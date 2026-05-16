@@ -1,0 +1,55 @@
+﻿@{
+    ViewBag.Title = "Personality Test";
+}
+
+<style>
+    body {
+        font-family: Arial;
+        text-align: center;
+        background-color: #f2f2f2;
+    }
+
+    .container {
+        margin-top: 40px;
+    }
+
+    img {
+        width: 250px;
+        height: 250px;
+        margin: 20px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+        img:hover {
+            transform: scale(1.05);
+        }
+
+    #result {
+        margin-top: 30px;
+        font-size: 25px;
+        color: darkblue;
+        font-weight: bold;
+    }
+</style>
+
+<div class="container">
+    <h1>Personality Test</h1>
+
+    <h3>Select the first image you notice</h3>
+
+    <img src="https://picsum.photos/id/237/300/300"
+         onclick="showResult('You are calm and thoughtful.')" />
+
+    <img src="https://picsum.photos/id/1025/300/300"
+         onclick="showResult('You are energetic and confident.')" />
+
+    <div id="result"></div>
+</div>
+
+<script>
+    function showResult(message) {
+        document.getElementById("result").innerHTML = message;
+    }
+</script>
